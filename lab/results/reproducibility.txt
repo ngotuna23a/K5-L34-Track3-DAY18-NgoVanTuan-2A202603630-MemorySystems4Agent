@@ -1,0 +1,1 @@
+REPRODUCIBILITY OK: benchmark.txt == benchmark-repeat.txt (byte-identical).

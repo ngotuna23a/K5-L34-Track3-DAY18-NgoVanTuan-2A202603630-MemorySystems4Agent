@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-02",
+  "python": "3.13.9",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "base_commit": "fab9df1fdb1654067011e421e7fe56078792d5dc",
+  "compact_threshold_tokens": 600,
+  "compact_keep_messages": 4,
+  "suites": {
+    "Standard": {
+      "profile_bytes_after_conversations": [
+        238,
+        238,
+        244,
+        297,
+        260,
+        284,
+        284,
+        284,
+        343,
+        343
+      ],
+      "recall_checks": [
+        {
+          "question": "Mình tên gì và đồ uống yêu thích là gì?",
+          "answer": "Tên: DũngCT; Đồ uống yêu thích: cà phê sữa đá.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Nhắc lại style trả lời mình thích và đồ uống yêu thích của mình.",
+          "answer": "Style trả lời mong muốn: thành bullet ngắn và có ví dụ thực tế; Đồ uống yêu thích: cà phê sữa đá.",
+          "score": 0.5,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Tên mình là gì và mình thích kiểu trả lời như thế nào?",
+          "answer": "Tên: DũngCT; Style trả lời mong muốn: thành bullet ngắn và có ví dụ thực tế.",
+          "score": 0.5,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Hiện tại mình đang ở đâu?",
+          "answer": "Nơi ở hiện tại: Huế.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Món ăn yêu thích của mình là gì và mình nuôi con gì?",
+          "answer": "Món ăn yêu thích: mì Quảng; Thú cưng: một bé corgi tên Bơ.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Bạn biết DũngCT là ai không? Hãy nhắc ngắn gọn tên và mối quan tâm chính của mình.",
+          "answer": "Tên: DũngCT; Mối quan tâm kỹ thuật: Python, AI agent và benchmark memory.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Hiện tại mình làm nghề gì và mình còn ở Huế không?",
+          "answer": "Nơi ở hiện tại: Huế; Nghề nghiệp hiện tại: MLOps engineer.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Nếu phải chọn giữa nghề cũ và nghề mới, nghề hiện tại của mình là gì?",
+          "answer": "Nghề nghiệp hiện tại: MLOps engineer.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Mình thích style trả lời như thế nào và hiện đang ở đâu?",
+          "answer": "Nơi ở hiện tại: Huế; Style trả lời mong muốn: ngắn gọn, có bullet và ví dụ thực chiến.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Đồ uống và món ăn yêu thích của mình là gì?",
+          "answer": "Đồ uống yêu thích: cà phê sữa đá; Món ăn yêu thích: mì Quảng.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Hiện tại mình đang ở đâu và mình nuôi con gì?",
+          "answer": "Nơi ở hiện tại: Huế; Thú cưng: một bé corgi tên Bơ.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Tóm tắt ngắn về mình: tên, nghề nghiệp hiện tại và hai mối quan tâm kỹ thuật chính.",
+          "answer": "Tên: DũngCT; Nghề nghiệp hiện tại: MLOps engineer; Mối quan tâm kỹ thuật: Python, AI ứng dụng và cách trình bày có ví dụ thực chiến.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Nhắc lại giúp mình: tên, nơi ở hiện tại, nghề nghiệp hiện tại, đồ uống yêu thích và style trả lời mình thích.",
+          "answer": "Tên: DũngCT; Nơi ở hiện tại: Huế; Nghề nghiệp hiện tại: MLOps engineer; Style trả lời mong muốn: ngắn gọn, có bullet và ví dụ thực chiến; còn tự nhiên hơn; Đồ uống yêu thích: cà phê sữa đá.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Nhắc lại giúp mình: tên, món ăn yêu thích và mình nuôi con gì.",
+          "answer": "Tên: DũngCT; Món ăn yêu thích: mì Quảng; Thú cưng: một bé corgi tên Bơ.",
+          "score": 1.0,
+          "profile_unchanged": true
+        }
+      ]
+    },
+    "Stress": {
+      "profile_bytes_after_conversations": [
+        276
+      ],
+      "recall_checks": [
+        {
+          "question": "Sang thread mới rồi, nhắc lại giúp mình tên, nghề nghiệp hiện tại, nơi ở hiện tại và style trả lời mình thích.",
+          "answer": "Tên: DũngCT Stress; Nơi ở hiện tại: Đà Nẵng; Nghề nghiệp hiện tại: MLOps engineer; Style trả lời mong muốn: theo dạng 3 bullet ngắn, có ví dụ thực chiến, nhấn trade-off giữa recall và token cost.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Nếu ai đó nhắc Huế, Hà Nội hay product manager, đâu mới là nghề nghiệp và nơi ở hiện tại của mình?",
+          "answer": "Nơi ở hiện tại: Đà Nẵng; Nghề nghiệp hiện tại: MLOps engineer.",
+          "score": 1.0,
+          "profile_unchanged": true
+        },
+        {
+          "question": "Nhắc lại giúp mình tên và style trả lời mình thích trong stress test này.",
+          "answer": "Tên: DũngCT Stress; Style trả lời mong muốn: theo dạng 3 bullet ngắn, có ví dụ thực chiến, nhấn trade-off giữa recall và token cost.",
+          "score": 1.0,
+          "profile_unchanged": true
+        }
+      ]
+    }
+  }
+}
